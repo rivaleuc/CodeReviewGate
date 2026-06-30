@@ -11,6 +11,7 @@ re-reviewed — a real merge gate, not a one-shot score.
 The verb is **"gate a change until consensus approves"** — the decision defaults **closed**
 (needs_changes), so nothing merges on an unclear or failed review.
 
+- **Live demo:** https://codereviewgate.pages.dev
 - **Contract (Bradbury, chain 4221):** `0xd8EB3Cef9AC665f333A49e9f4Ee2b8e2CE905c22`
 - **Deployed from:** `rivale` (`0xc388…51A44`)
 - **Explorer:** https://explorer-bradbury.genlayer.com/contract/0xd8EB3Cef9AC665f333A49e9f4Ee2b8e2CE905c22
