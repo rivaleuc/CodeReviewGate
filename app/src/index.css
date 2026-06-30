@@ -1,0 +1,41 @@
+@import "tailwindcss";
+
+/* ----- CodeReviewGate palette: github green + blue, near-black ----- */
+@theme {
+  --color-background: #0a0d12;
+  --color-surface: #0e1117;
+  --color-card: #11151c;
+  --color-border: #232b36;
+  --color-foreground: #e6edf3;
+  --color-muted: #8b949e;
+
+  --color-primary: #3fb950;            /* github green — approved */
+  --color-primary-foreground: #03110a;
+  --color-accent: #58a6ff;             /* github blue — review */
+
+  --color-true: #3fb950;               /* approved */
+  --color-false: #f0883e;              /* needs changes (amber-orange) */
+  --color-unverifiable: #d29922;
+  --color-ring: #58a6ff;
+
+  --font-sans: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+}
+
+@keyframes marquee { from { transform: translateX(0); } to { transform: translateX(calc(-100% - var(--gap, 1rem))); } }
+@keyframes gradient-x { to { background-position: 200% center; } }
+@keyframes meteor { 0% { transform: rotate(215deg) translateX(0); opacity: 1; } 70% { opacity: 1; } 100% { transform: rotate(215deg) translateX(-560px); opacity: 0; } }
+@keyframes shiny { 0% { background-position: calc(-100% - var(--shiny-w, 100px)) 0; } 100% { background-position: calc(100% + var(--shiny-w, 100px)) 0; } }
+@keyframes scan { 0% { transform: translateY(-120%); } 100% { transform: translateY(120%); } }
+@keyframes pulse-ring { 0% { transform: scale(.8); opacity: .5; } 100% { transform: scale(2.2); opacity: 0; } }
+
+@layer base {
+  * { border-color: var(--color-border); }
+  html { scroll-behavior: smooth; }
+  body {
+    background: var(--color-background);
+    color: var(--color-foreground);
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+  }
+  ::selection { background: color-mix(in oklab, var(--color-primary) 32%, transparent); }
+}
